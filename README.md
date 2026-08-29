@@ -30,7 +30,7 @@ Prompt engineering consultant blending museology and AI — I craft conversation
 
 Museology background with hands-on experience in gallery operations, visitor experience, workshop coordination, and school group management — now focused on AI project development and prompt engineering, most recently at The Ethno Legacy crafting AI-driven cultural heritage narratives.
 
-Open to prompt engineering / AI project roles in Bangalore.
+Open to prompt engineering / AI project freelancing in Bangalor
 
 #### Connect
 
